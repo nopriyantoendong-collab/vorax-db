@@ -36,19 +36,5 @@
     "createdAt": "2026-09-22T00:43:15.944Z",
     "isBanned": false,
     "fcmToken": "f_kZLz-aRbG5_haYMHxHGE:APA91bFr3yXdm1avN--A5DkiXzc7Le4ow6XbH42lptBXMMaJAH_UZMSMCndPWLNbYBl3NPtNa5Ye6vNEgtaIupulAOtNEU2GxFI-Smai0RwGSQh8YQsmdXU"
-  },
-  {
-    "username": "tes",
-    "password": "1",
-    "role": "owner",
-    "expiredDate": "08 Des 2026, 14.52",
-    "createdAt": "2026-11-29T14:52:40.691Z",
-    "createdBy": "kingz",
-    "parent": "kingz",
-    "telegram": "@noprinotdev2",
-    "buyerName": "buyer",
-    "buyerTelegram": "@buyer",
-    "paymentProofUrl": null,
-    "paymentProofUploadedAt": null
   }
 ]
